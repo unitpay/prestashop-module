@@ -12,7 +12,7 @@ class Unitpay extends PaymentModule
         $this->name = 'unitpay';
         $this->tab = 'payments_gateways';
 		$this->controllers = array('payment_process', 'callback');
-        $this->version = '1.0.0';
+        $this->version = '2.0.1';
         $this->author = 'Юнитмобайл';
         $this->need_instance = 0;
         $this->ps_versions_compliancy = array('min' => '1.6', 'max' => _PS_VERSION_);

@@ -2,7 +2,7 @@
 <module>
     <name>unitpay</name>
     <displayName><![CDATA[UnitPay]]></displayName>
-    <version><![CDATA[1.0.0]]></version>
+    <version><![CDATA[2.0.1]]></version>
     <description><![CDATA[Модуль для подключения платежной системы UnitPay]]></description>
     <author><![CDATA[Юнитмобайл]]></author>
     <tab><![CDATA[payments_gateways]]></tab>
